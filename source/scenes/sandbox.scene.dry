@@ -2040,6 +2040,7 @@ on-arrival: train_capacity = 70000;
 @edit_popularity
 
 - @edit_b_pop: Edit <span style="color: #700000;">*Bolshevik</span> Popularity
+- @edit_m_pop: Edit Menshevik Popularity
 - @sandbox_back: Back to Sandbox
 
 @edit_b_pop
@@ -2125,6 +2126,92 @@ on-arrival: underclass_b -=10;
 @lower_b_elites
 go-to: lower_b_pop
 on-arrival: elites_b -=10;
+
+@edit_m_pop
+
+- @raise_m_pop: Raise Menshevik Popularity
+- @lower_m_pop: Lower Menshevik Popularity
+- @pop_Back: Back to Party Popularity
+
+
+@raise_m_pop
+
+- @raise_m_total: Raise Menshevik Total Support
+- @raise_m_worker: Raise Menshevik Worker Support
+- @raise_m_middle: Raise Menshevik Middle-Class Support
+- @raise_m_peasant: Raise Menshevik Peasant Support
+- @raise_m_soldiers: Raise Menshevik Soldier Support
+- @raise_m_lumpen: Raise Menshevik Lumpenproletariat Support
+- @raise_m_elites: Raise Menshevik Bourgeoisie and Noble Support
+- @edit_m_pop: Back to Menshevik Support
+
+@raise_m_total
+go-to: raise_m_pop
+on-arrival: workers_m +=10; middle_m +=10; peasants_m += 10; soldiers_m +=10; underclass_m +=10; elites_m +=10;
+
+@raise_m_worker
+go-to: raise_m_pop
+on-arrival: workers_m += 10;
+
+@raise_m_middle
+go-to: raise_m_pop
+on-arrival: middle_m += 10;
+
+@raise_m_peasant
+go-to: raise_m_pop
+on-arrival: peasants_m += 10;
+
+@raise_m_soldiers
+go-to: raise_m_pop
+on-arrival: soldiers_m +=10;
+
+@raise_m_lumpen
+go-to: raise_m_pop
+on-arrival: underclass_m +=10;
+
+@raise_m_elites
+go-to: raise_m_pop
+on-arrival: elites_m +=10;
+
+
+@lower_m_pop
+
+- @lower_m_total: Lower Menshevik Total Support
+- @lower_m_worker: Lower Menshevik Worker Support
+- @lower_m_middle: Lower Menshevik Middle-Class Support
+- @lower_m_peasant: Lower Menshevik Peasant Support
+- @lower_m_soldiers: Lower Menshevik Soldier Support
+- @lower_m_lumpen: Lower Menshevik Lumpenproletariat Support
+- @lower_m_elites: Lower Menshevik Bourgeoisie and Noble Support
+- @edit_m_pop: Back to Menshevik Support
+
+@lower_m_total
+go-to: lower_m_pop
+on-arrival: workers_m -=10; middle_m -=10; peasants_m -= 10; soldiers_m -=10; underclass_m -=10; elites_m -=10;
+
+@lower_m_worker
+go-to: lower_m_pop
+on-arrival: workers_m -= 10;
+
+@lower_m_middle
+go-to: lower_m_pop
+on-arrival: middle_m -= 10;
+
+@lower_m_peasant
+go-to: lower_m_pop
+on-arrival: peasants_m -= 10;
+
+@lower_m_soldiers
+go-to: lower_m_pop
+on-arrival: soldiers_m -=10;
+
+@lower_m_lumpen
+go-to: lower_m_pop
+on-arrival: underclass_m -=10;
+
+@lower_m_elites
+go-to: lower_m_pop
+on-arrival: elites_m -=10;
 
 
 @pop_back
