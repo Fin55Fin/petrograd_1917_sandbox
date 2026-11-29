@@ -2133,7 +2133,7 @@ on-arrival: elites_b -=10;
 
 - @raise_m_pop: Raise Menshevik Popularity
 - @lower_m_pop: Lower Menshevik Popularity
-- @pop_Back: Back to Party Popularity
+- @pop_back: Back to Party Popularity
 
 
 @raise_m_pop
@@ -2219,7 +2219,7 @@ on-arrival: elites_m -=10;
 
 - @raise_sr_pop: Raise Socialist-Revolutionaries Popularity
 - @lower_sr_pop: Lower Socialist-Revolutionaries Popularity
-- @pop_Back: Back to Party Popularity
+- @pop_back: Back to Party Popularity
 
 
 @raise_sr_pop
@@ -2305,7 +2305,7 @@ on-arrival: elites_sr -=10;
 
 - @raise_k_pop: Raise Kadet Popularity
 - @lower_k_pop: Lower Kadet Popularity
-- @pop_Back: Back to Party Popularity
+- @pop_back: Back to Party Popularity
 
 
 @raise_k_pop
