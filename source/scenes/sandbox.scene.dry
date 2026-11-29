@@ -2055,7 +2055,7 @@ on-arrival: train_capacity = 70000;
 - @raise_b_peasant: Raise Bolshevik Peasant Support
 - @raise_b_soldiers: Raise Bolshevik Soldier Support
 - @raise_b_lumpen: Raise Bolshevik Lumpenproletariat Support
-- @raise_b_elites: Raise Bolshevik Bourgoise and Noble Support
+- @raise_b_elites: Raise Bolshevik Bourgeoisie and Noble Support
 - @edit_b_pop: Back to Bolshevik Support
 
 @raise_b_worker
