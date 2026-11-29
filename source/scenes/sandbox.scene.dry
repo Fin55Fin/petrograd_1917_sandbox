@@ -2041,6 +2041,8 @@ on-arrival: train_capacity = 70000;
 
 - @edit_b_pop: Edit <span style="color: #700000;">*Bolshevik</span> Popularity
 - @edit_m_pop: Edit Menshevik Popularity
+- @edit_sr_pop: Edit Socialist-Revolutionary Popularity
+- @edit_k_pop: Edit Kadet Popularity
 - @sandbox_back: Back to Sandbox
 
 @edit_b_pop
@@ -2298,6 +2300,93 @@ on-arrival: underclass_sr -=10;
 @lower_sr_elites
 go-to: lower_sr_pop
 on-arrival: elites_sr -=10;
+
+@edit_k_pop
+
+- @raise_k_pop: Raise Kadet Popularity
+- @lower_k_pop: Lower Kadet Popularity
+- @pop_Back: Back to Party Popularity
+
+
+@raise_k_pop
+
+- @raise_k_total: Raise Kadet Total Support
+- @raise_k_worker: Raise Kadet Worker Support
+- @raise_k_middle: Raise Kadet Middle-Class Support
+- @raise_k_peasant: Raise Kadet Peasant Support
+- @raise_k_soldiers: Raise Kadet Soldier Support
+- @raise_k_lumpen: Raise Kadet Lumpenproletariat Support
+- @raise_k_elites: Raise Kadet Bourgeoisie and Noble Support
+- @edit_k_pop: Back to Kadet Support
+
+@raise_k_total
+go-to: raise_k_pop
+on-arrival: workers_k +=10; middle_k +=10; peasants_k += 10; soldiers_k +=10; underclass_k +=10; elites_k +=10;
+
+@raise_k_worker
+go-to: raise_k_pop
+on-arrival: workers_k += 10;
+
+@raise_k_middle
+go-to: raise_k_pop
+on-arrival: middle_k += 10;
+
+@raise_k_peasant
+go-to: raise_k_pop
+on-arrival: peasants_k += 10;
+
+@raise_k_soldiers
+go-to: raise_k_pop
+on-arrival: soldiers_k +=10;
+
+@raise_k_lumpen
+go-to: raise_k_pop
+on-arrival: underclass_k +=10;
+
+@raise_k_elites
+go-to: raise_k_pop
+on-arrival: elites_k +=10;
+
+
+@lower_k_pop
+
+- @lower_k_total: Lower Kadet Total Support
+- @lower_k_worker: Lower Kadet Worker Support
+- @lower_k_middle: Lower Kadet Middle-Class Support
+- @lower_k_peasant: Lower Kadet Peasant Support
+- @lower_k_soldiers: Lower Kadet Soldier Support
+- @lower_k_lumpen: Lower Kadet Lumpenproletariat Support
+- @lower_k_elites: Lower Kadet Bourgeoisie and Noble Support
+- @edit_k_pop: Back to Kadet Support
+
+@lower_k_total
+go-to: lower_k_pop
+on-arrival: workers_k -=10; middle_k -=10; peasants_k -= 10; soldiers_k -=10; underclass_k -=10; elites_k -=10;
+
+@lower_k_worker
+go-to: lower_k_pop
+on-arrival: workers_k -= 10;
+
+@lower_k_middle
+go-to: lower_k_pop
+on-arrival: middle_k -= 10;
+
+@lower_k_peasant
+go-to: lower_k_pop
+on-arrival: peasants_k -= 10;
+
+@lower_k_soldiers
+go-to: lower_k_pop
+on-arrival: soldiers_k -=10;
+
+@lower_k_lumpen
+go-to: lower_k_pop
+on-arrival: underclass_k -=10;
+
+@lower_k_elites
+go-to: lower_k_pop
+on-arrival: elites_k -=10;
+
 
 
 
