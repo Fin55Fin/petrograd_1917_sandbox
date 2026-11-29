@@ -2390,11 +2390,11 @@ on-arrival: elites_k -=10;
 
 @edit_misc_pop
 
--@edit_con_pop: Edit Conservative Popularity
--@edit_popsoc_pop: Edit Popular Socialist Popularity
+-@edit_conservative_pop: Edit Conservative Popularity
+-@edit_popular_socialist_pop: Edit Popular Socialist Popularity
 -@edit_anarchist_pop: Edit Anarchist Popularity
 -@edit_other_pop: Edit 'Others' Popularity
--@edit_no_pop: Edit 'Nobody' Popularity
+-@edit_none_pop: Edit 'Nobody' Popularity
 -@pop_back: Back to Party Popularity
 
 @edit_conservative_pop
