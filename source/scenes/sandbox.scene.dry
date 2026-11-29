@@ -2052,6 +2052,10 @@ on-arrival: train_capacity = 70000;
 
 - @raise_b_worker: Raise Bolshevik Worker Support
 - @raise_b_middle: Raise Bolshevik Middle-Class Support
+- @raise_b_peasant: Raise Bolshevik Peasant Support
+- @raise_b_soldiers: Raise Bolshevik Soldier Support
+- @raise_b_lumpen: Raise Bolshevik Lumpenproletariat Support
+- @raise_b_elites: Raise Bolshevik Bourgoise and Noble Support
 - @edit_b_pop: Back to Bolshevik Support
 
 @raise_b_worker
@@ -2061,6 +2065,22 @@ on-arrival: workers_b += 10;
 @raise_b_middle
 go-to: raise_b_pop
 on-arrival: middle_b += 10;
+
+@raise_b_peasant
+go-to: raise_b_pop
+on-arrival: peasants_b += 10;
+
+@raise_b_soldiers
+go-to: raise_b_pop
+on-arrival: soldiers_b +=10;
+
+@raise_b_lumpen
+go-to: raise_b_pop
+on-arrival: underclass_b +=10;
+
+@raise_b_elites
+go-to: raise_b_pop
+on-arrival: elites_b +=10;
 
 @lower_b_pop
 
