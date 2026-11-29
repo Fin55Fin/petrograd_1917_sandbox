@@ -2213,6 +2213,93 @@ on-arrival: underclass_m -=10;
 go-to: lower_m_pop
 on-arrival: elites_m -=10;
 
+@edit_sr_pop
+
+- @raise_sr_pop: Raise Socialist-Revolutionaries Popularity
+- @lower_sr_pop: Lower Socialist-Revolutionaries Popularity
+- @pop_Back: Back to Party Popularity
+
+
+@raise_sr_pop
+
+- @raise_sr_total: Raise Socialist-Revolutionaries Total Support
+- @raise_sr_worker: Raise Socialist-Revolutionaries Worker Support
+- @raise_sr_middle: Raise Socialist-Revolutionaries Middle-Class Support
+- @raise_sr_peasant: Raise Socialist-Revolutionaries Peasant Support
+- @raise_sr_soldiers: Raise Socialist-Revolutionaries Soldier Support
+- @raise_sr_lumpen: Raise Socialist-Revolutionaries Lumpenproletariat Support
+- @raise_sr_elites: Raise Socialist-Revolutionaries Bourgeoisie and Noble Support
+- @edit_sr_pop: Back to Socialist-Revolutionaries Support
+
+@raise_sr_total
+go-to: raise_sr_pop
+on-arrival: workers_sr +=10; middle_sr +=10; peasants_sr += 10; soldiers_sr +=10; underclass_sr +=10; elites_sr +=10;
+
+@raise_sr_worker
+go-to: raise_sr_pop
+on-arrival: workers_sr += 10;
+
+@raise_sr_middle
+go-to: raise_sr_pop
+on-arrival: middle_sr += 10;
+
+@raise_sr_peasant
+go-to: raise_sr_pop
+on-arrival: peasants_sr += 10;
+
+@raise_sr_soldiers
+go-to: raise_sr_pop
+on-arrival: soldiers_sr +=10;
+
+@raise_sr_lumpen
+go-to: raise_sr_pop
+on-arrival: underclass_sr +=10;
+
+@raise_sr_elites
+go-to: raise_sr_pop
+on-arrival: elites_sr +=10;
+
+
+@lower_sr_pop
+
+- @lower_sr_total: Lower Socialist-Revolutionaries Total Support
+- @lower_sr_worker: Lower Socialist-Revolutionaries Worker Support
+- @lower_sr_middle: Lower Socialist-Revolutionaries Middle-Class Support
+- @lower_sr_peasant: Lower Socialist-Revolutionaries Peasant Support
+- @lower_sr_soldiers: Lower Socialist-Revolutionaries Soldier Support
+- @lower_sr_lumpen: Lower Socialist-Revolutionaries Lumpenproletariat Support
+- @lower_sr_elites: Lower Socialist-Revolutionaries Bourgeoisie and Noble Support
+- @edit_sr_pop: Back to Socialist-Revolutionaries Support
+
+@lower_sr_total
+go-to: lower_sr_pop
+on-arrival: workers_sr -=10; middle_sr -=10; peasants_sr -= 10; soldiers_sr -=10; underclass_sr -=10; elites_sr -=10;
+
+@lower_sr_worker
+go-to: lower_sr_pop
+on-arrival: workers_sr -= 10;
+
+@lower_sr_middle
+go-to: lower_sr_pop
+on-arrival: middle_sr -= 10;
+
+@lower_sr_peasant
+go-to: lower_sr_pop
+on-arrival: peasants_sr -= 10;
+
+@lower_sr_soldiers
+go-to: lower_sr_pop
+on-arrival: soldiers_sr -=10;
+
+@lower_sr_lumpen
+go-to: lower_sr_pop
+on-arrival: underclass_sr -=10;
+
+@lower_sr_elites
+go-to: lower_sr_pop
+on-arrival: elites_sr -=10;
+
+
 
 @pop_back
 go-to: edit_popularity
