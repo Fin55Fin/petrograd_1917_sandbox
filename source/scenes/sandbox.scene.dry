@@ -7,8 +7,8 @@ go-to: sandbox_menu
 
 @sandbox_menu
 
-- @clear_hand
-- @make_adv_available
+- @clear_hand: Clear Hand
+- @make_adv_available: Make Advisors Available
 - @edit_budget: Edit the Budget
 - @edit_resources: Edit Party Resources
 - @edit_militiary: Edit the militiary
