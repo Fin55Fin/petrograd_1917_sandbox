@@ -2043,6 +2043,7 @@ on-arrival: train_capacity = 70000;
 - @edit_m_pop: Edit Menshevik Popularity
 - @edit_sr_pop: Edit Socialist-Revolutionary Popularity
 - @edit_k_pop: Edit Kadet Popularity
+- @edit_misc_pop: Edit Non-Playable Party Popularity
 - @sandbox_back: Back to Sandbox
 
 @edit_b_pop
@@ -2387,8 +2388,447 @@ on-arrival: underclass_k -=10;
 go-to: lower_k_pop
 on-arrival: elites_k -=10;
 
+@edit_misc_pop
+
+-@edit_con_pop: Edit Conservative Popularity
+-@edit_popsoc_pop: Edit Popular Socialist Popularity
+-@edit_anarchist_pop: Edit Anarchist Popularity
+-@edit_other_pop: Edit 'Others' Popularity
+-@edit_no_pop: Edit 'Nobody' Popularity
+-@pop_back: Back to Party Popularity
+
+@edit_conservative_pop
+
+- @raise_conservative_pop: Raise Conservative Popularity
+- @lower_conservative_pop: Lower Conservative Popularity
+- @misc_back: Back to Party Popularity
 
 
+@raise_conservative_pop
+
+- @raise_conservative_total: Raise Conservative Total Support
+- @raise_conservative_worker: Raise Conservative Worker Support
+- @raise_conservative_middle: Raise Conservative Middle-Class Support
+- @raise_conservative_peasant: Raise Conservative Peasant Support
+- @raise_conservative_soldiers: Raise Conservative Soldier Support
+- @raise_conservative_lumpen: Raise Conservative Lumpenproletariat Support
+- @raise_conservative_elites: Raise Conservative Bourgeoisie and Noble Support
+- @edit_conservative_pop: Back to Conservative Support
+
+@raise_conservative_total
+go-to: raise_conservative_pop
+on-arrival: workers_conservative +=10; middle_conservative +=10; peasants_conservative += 10; soldiers_conservative +=10; underclass_conservative +=10; elites_conservative +=10;
+
+@raise_conservative_worker
+go-to: raise_conservative_pop
+on-arrival: workers_conservative += 10;
+
+@raise_conservative_middle
+go-to: raise_conservative_pop
+on-arrival: middle_conservative += 10;
+
+@raise_conservative_peasant
+go-to: raise_conservative_pop
+on-arrival: peasants_conservative += 10;
+
+@raise_conservative_soldiers
+go-to: raise_conservative_pop
+on-arrival: soldiers_conservative +=10;
+
+@raise_conservative_lumpen
+go-to: raise_conservative_pop
+on-arrival: underclass_conservative +=10;
+
+@raise_conservative_elites
+go-to: raise_conservative_pop
+on-arrival: elites_conservative +=10;
+
+
+@lower_conservative_pop
+
+- @lower_conservative_total: Lower Conservative Total Support
+- @lower_conservative_worker: Lower Conservative Worker Support
+- @lower_conservative_middle: Lower Conservative Middle-Class Support
+- @lower_conservative_peasant: Lower Conservative Peasant Support
+- @lower_conservative_soldiers: Lower Conservative Soldier Support
+- @lower_conservative_lumpen: Lower Conservative Lumpenproletariat Support
+- @lower_conservative_elites: Lower Conservative Bourgeoisie and Noble Support
+- @edit_conservative_pop: Back to Conservative Support
+
+@lower_conservative_total
+go-to: lower_conservative_pop
+on-arrival: workers_conservative -=10; middle_conservative -=10; peasants_conservative -= 10; soldiers_conservative -=10; underclass_conservative -=10; elites_conservative -=10;
+
+@lower_conservative_worker
+go-to: lower_conservative_pop
+on-arrival: workers_conservative -= 10;
+
+@lower_conservative_middle
+go-to: lower_conservative_pop
+on-arrival: middle_conservative -= 10;
+
+@lower_conservative_peasant
+go-to: lower_conservative_pop
+on-arrival: peasants_conservative -= 10;
+
+@lower_conservative_soldiers
+go-to: lower_conservative_pop
+on-arrival: soldiers_conservative -=10;
+
+@lower_conservative_lumpen
+go-to: lower_conservative_pop
+on-arrival: underclass_conservative -=10;
+
+@lower_conservative_elites
+go-to: lower_conservative_pop
+on-arrival: elites_conservative -=10;
+
+@edit_popular_socialist_pop
+
+- @raise_popular_socialist_pop: Raise Popular Socialist Popularity
+- @lower_popular_socialist_pop: Lower Popular Socialist Popularity
+- @misc_back: Back to Party Popularity
+
+
+@raise_popular_socialist_pop
+
+- @raise_popular_socialist_total: Raise Popular Socialist Total Support
+- @raise_popular_socialist_worker: Raise Popular Socialist Worker Support
+- @raise_popular_socialist_middle: Raise Popular Socialist Middle-Class Support
+- @raise_popular_socialist_peasant: Raise Popular Socialist Peasant Support
+- @raise_popular_socialist_soldiers: Raise Popular Socialist Soldier Support
+- @raise_popular_socialist_lumpen: Raise Popular Socialist Lumpenproletariat Support
+- @raise_popular_socialist_elites: Raise Popular Socialist Bourgeoisie and Noble Support
+- @edit_popular_socialist_pop: Back to Popular Socialist Support
+
+@raise_popular_socialist_total
+go-to: raise_popular_socialist_pop
+on-arrival: workers_popular_socialist +=10; middle_popular_socialist +=10; peasants_popular_socialist += 10; soldiers_popular_socialist +=10; underclass_popular_socialist +=10; elites_popular_socialist +=10;
+
+@raise_popular_socialist_worker
+go-to: raise_popular_socialist_pop
+on-arrival: workers_popular_socialist += 10;
+
+@raise_popular_socialist_middle
+go-to: raise_popular_socialist_pop
+on-arrival: middle_popular_socialist += 10;
+
+@raise_popular_socialist_peasant
+go-to: raise_popular_socialist_pop
+on-arrival: peasants_popular_socialist += 10;
+
+@raise_popular_socialist_soldiers
+go-to: raise_popular_socialist_pop
+on-arrival: soldiers_popular_socialist +=10;
+
+@raise_popular_socialist_lumpen
+go-to: raise_popular_socialist_pop
+on-arrival: underclass_popular_socialist +=10;
+
+@raise_popular_socialist_elites
+go-to: raise_popular_socialist_pop
+on-arrival: elites_popular_socialist +=10;
+
+
+@lower_popular_socialist_pop
+
+- @lower_popular_socialist_total: Lower Popular Socialist Total Support
+- @lower_popular_socialist_worker: Lower Popular Socialist Worker Support
+- @lower_popular_socialist_middle: Lower Popular Socialist Middle-Class Support
+- @lower_popular_socialist_peasant: Lower Popular Socialist Peasant Support
+- @lower_popular_socialist_soldiers: Lower Popular Socialist Soldier Support
+- @lower_popular_socialist_lumpen: Lower Popular Socialist Lumpenproletariat Support
+- @lower_popular_socialist_elites: Lower Popular Socialist Bourgeoisie and Noble Support
+- @edit_popular_socialist_pop: Back to Popular Socialist Support
+
+@lower_popular_socialist_total
+go-to: lower_popular_socialist_pop
+on-arrival: workers_popular_socialist -=10; middle_popular_socialist -=10; peasants_popular_socialist -= 10; soldiers_popular_socialist -=10; underclass_popular_socialist -=10; elites_popular_socialist -=10;
+
+@lower_popular_socialist_worker
+go-to: lower_popular_socialist_pop
+on-arrival: workers_popular_socialist -= 10;
+
+@lower_popular_socialist_middle
+go-to: lower_popular_socialist_pop
+on-arrival: middle_popular_socialist -= 10;
+
+@lower_popular_socialist_peasant
+go-to: lower_popular_socialist_pop
+on-arrival: peasants_popular_socialist -= 10;
+
+@lower_popular_socialist_soldiers
+go-to: lower_popular_socialist_pop
+on-arrival: soldiers_popular_socialist -=10;
+
+@lower_popular_socialist_lumpen
+go-to: lower_popular_socialist_pop
+on-arrival: underclass_popular_socialist -=10;
+
+@lower_popular_socialist_elites
+go-to: lower_popular_socialist_pop
+on-arrival: elites_popular_socialist -=10;
+
+@edit_anarchist_pop
+
+- @raise_anarchist_pop: Raise Anarchist Popularity
+- @lower_anarchist_pop: Lower Anarchist Popularity
+- @misc_back: Back to Party Popularity
+
+
+@raise_anarchist_pop
+
+- @raise_anarchist_total: Raise Anarchist Total Support
+- @raise_anarchist_worker: Raise Anarchist Worker Support
+- @raise_anarchist_middle: Raise Anarchist Middle-Class Support
+- @raise_anarchist_peasant: Raise Anarchist Peasant Support
+- @raise_anarchist_soldiers: Raise Anarchist Soldier Support
+- @raise_anarchist_lumpen: Raise Anarchist Lumpenproletariat Support
+- @raise_anarchist_elites: Raise Anarchist Bourgeoisie and Noble Support
+- @edit_anarchist_pop: Back to Anarchist Support
+
+@raise_anarchist_total
+go-to: raise_anarchist_pop
+on-arrival: workers_anarchist +=10; middle_anarchist +=10; peasants_anarchist += 10; soldiers_anarchist +=10; underclass_anarchist +=10; elites_anarchist +=10;
+
+@raise_anarchist_worker
+go-to: raise_anarchist_pop
+on-arrival: workers_anarchist += 10;
+
+@raise_anarchist_middle
+go-to: raise_anarchist_pop
+on-arrival: middle_anarchist += 10;
+
+@raise_anarchist_peasant
+go-to: raise_anarchist_pop
+on-arrival: peasants_anarchist += 10;
+
+@raise_anarchist_soldiers
+go-to: raise_anarchist_pop
+on-arrival: soldiers_anarchist +=10;
+
+@raise_anarchist_lumpen
+go-to: raise_anarchist_pop
+on-arrival: underclass_anarchist +=10;
+
+@raise_anarchist_elites
+go-to: raise_anarchist_pop
+on-arrival: elites_anarchist +=10;
+
+
+@lower_anarchist_pop
+
+- @lower_anarchist_total: Lower Anarchist Total Support
+- @lower_anarchist_worker: Lower Anarchist Worker Support
+- @lower_anarchist_middle: Lower Anarchist Middle-Class Support
+- @lower_anarchist_peasant: Lower Anarchist Peasant Support
+- @lower_anarchist_soldiers: Lower Anarchist Soldier Support
+- @lower_anarchist_lumpen: Lower Anarchist Lumpenproletariat Support
+- @lower_anarchist_elites: Lower Anarchist Bourgeoisie and Noble Support
+- @edit_anarchist_pop: Back to Anarchist Support
+
+@lower_anarchist_total
+go-to: lower_anarchist_pop
+on-arrival: workers_anarchist -=10; middle_anarchist -=10; peasants_anarchist -= 10; soldiers_anarchist -=10; underclass_anarchist -=10; elites_anarchist -=10;
+
+@lower_anarchist_worker
+go-to: lower_anarchist_pop
+on-arrival: workers_anarchist -= 10;
+
+@lower_anarchist_middle
+go-to: lower_anarchist_pop
+on-arrival: middle_anarchist -= 10;
+
+@lower_anarchist_peasant
+go-to: lower_anarchist_pop
+on-arrival: peasants_anarchist -= 10;
+
+@lower_anarchist_soldiers
+go-to: lower_anarchist_pop
+on-arrival: soldiers_anarchist -=10;
+
+@lower_anarchist_lumpen
+go-to: lower_anarchist_pop
+on-arrival: underclass_anarchist -=10;
+
+@lower_anarchist_elites
+go-to: lower_anarchist_pop
+on-arrival: elites_anarchist -=10;
+
+@edit_other_pop
+
+- @raise_other_pop: Raise Other Popularity
+- @lower_other_pop: Lower Other Popularity
+- @misc_back: Back to Party Popularity
+
+
+@raise_other_pop
+
+- @raise_other_total: Raise Other Total Support
+- @raise_other_worker: Raise Other Worker Support
+- @raise_other_middle: Raise Other Middle-Class Support
+- @raise_other_peasant: Raise Other Peasant Support
+- @raise_other_soldiers: Raise Other Soldier Support
+- @raise_other_lumpen: Raise Other Lumpenproletariat Support
+- @raise_other_elites: Raise Other Bourgeoisie and Noble Support
+- @edit_other_pop: Back to Other Support
+
+@raise_other_total
+go-to: raise_other_pop
+on-arrival: workers_other +=10; middle_other +=10; peasants_other += 10; soldiers_other +=10; underclass_other +=10; elites_other +=10;
+
+@raise_other_worker
+go-to: raise_other_pop
+on-arrival: workers_other += 10;
+
+@raise_other_middle
+go-to: raise_other_pop
+on-arrival: middle_other += 10;
+
+@raise_other_peasant
+go-to: raise_other_pop
+on-arrival: peasants_other += 10;
+
+@raise_other_soldiers
+go-to: raise_other_pop
+on-arrival: soldiers_other +=10;
+
+@raise_other_lumpen
+go-to: raise_other_pop
+on-arrival: underclass_other +=10;
+
+@raise_other_elites
+go-to: raise_other_pop
+on-arrival: elites_other +=10;
+
+
+@lower_other_pop
+
+- @lower_other_total: Lower Other Total Support
+- @lower_other_worker: Lower Other Worker Support
+- @lower_other_middle: Lower Other Middle-Class Support
+- @lower_other_peasant: Lower Other Peasant Support
+- @lower_other_soldiers: Lower Other Soldier Support
+- @lower_other_lumpen: Lower Other Lumpenproletariat Support
+- @lower_other_elites: Lower Other Bourgeoisie and Noble Support
+- @edit_other_pop: Back to Other Support
+
+@lower_other_total
+go-to: lower_other_pop
+on-arrival: workers_other -=10; middle_other -=10; peasants_other -= 10; soldiers_other -=10; underclass_other -=10; elites_other -=10;
+
+@lower_other_worker
+go-to: lower_other_pop
+on-arrival: workers_other -= 10;
+
+@lower_other_middle
+go-to: lower_other_pop
+on-arrival: middle_other -= 10;
+
+@lower_other_peasant
+go-to: lower_other_pop
+on-arrival: peasants_other -= 10;
+
+@lower_other_soldiers
+go-to: lower_other_pop
+on-arrival: soldiers_other -=10;
+
+@lower_other_lumpen
+go-to: lower_other_pop
+on-arrival: underclass_other -=10;
+
+@lower_other_elites
+go-to: lower_other_pop
+on-arrival: elites_other -=10;
+
+@edit_none_pop
+
+- @raise_none_pop: Raise No Popularity
+- @lower_none_pop: Lower No Popularity
+- @misc_back: Back to Party Popularity
+
+
+@raise_none_pop
+
+- @raise_none_total: Raise No Total Support
+- @raise_none_worker: Raise No Worker Support
+- @raise_none_middle: Raise No Middle-Class Support
+- @raise_none_peasant: Raise No Peasant Support
+- @raise_none_soldiers: Raise No Soldier Support
+- @raise_none_lumpen: Raise No Lumpenproletariat Support
+- @raise_none_elites: Raise No Bourgeoisie and Noble Support
+- @edit_none_pop: Back to No Support
+
+@raise_none_total
+go-to: raise_none_pop
+on-arrival: workers_none +=10; middle_none +=10; peasants_none += 10; soldiers_none +=10; underclass_none +=10; elites_none +=10;
+
+@raise_none_worker
+go-to: raise_none_pop
+on-arrival: workers_none += 10;
+
+@raise_none_middle
+go-to: raise_none_pop
+on-arrival: middle_none += 10;
+
+@raise_none_peasant
+go-to: raise_none_pop
+on-arrival: peasants_none += 10;
+
+@raise_none_soldiers
+go-to: raise_none_pop
+on-arrival: soldiers_none +=10;
+
+@raise_none_lumpen
+go-to: raise_none_pop
+on-arrival: underclass_none +=10;
+
+@raise_none_elites
+go-to: raise_none_pop
+on-arrival: elites_none +=10;
+
+
+@lower_none_pop
+
+- @lower_none_total: Lower No Total Support
+- @lower_none_worker: Lower No Worker Support
+- @lower_none_middle: Lower No Middle-Class Support
+- @lower_none_peasant: Lower No Peasant Support
+- @lower_none_soldiers: Lower No Soldier Support
+- @lower_none_lumpen: Lower No Lumpenproletariat Support
+- @lower_none_elites: Lower No Bourgeoisie and Noble Support
+- @edit_none_pop: Back to No Support
+
+@lower_none_total
+go-to: lower_none_pop
+on-arrival: workers_none -=10; middle_none -=10; peasants_none -= 10; soldiers_none -=10; underclass_none -=10; elites_none -=10;
+
+@lower_none_worker
+go-to: lower_none_pop
+on-arrival: workers_none -= 10;
+
+@lower_none_middle
+go-to: lower_none_pop
+on-arrival: middle_none -= 10;
+
+@lower_none_peasant
+go-to: lower_none_pop
+on-arrival: peasants_none -= 10;
+
+@lower_none_soldiers
+go-to: lower_none_pop
+on-arrival: soldiers_none -=10;
+
+@lower_none_lumpen
+go-to: lower_none_pop
+on-arrival: underclass_none -=10;
+
+@lower_none_elites
+go-to: lower_none_pop
+on-arrival: elites_none -=10;
+
+@misc_back
+go-to:edit_misc_pop
 
 @pop_back
 go-to: edit_popularity
